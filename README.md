@@ -91,29 +91,43 @@ A Streamlit web app was created to:
 
 ## Power BI Dashboard
 
-A Power BI dashboard was built to visualize:
- * Churn rate by contract type
- * Churn by payment method
- * Churn by tenure and age group
- * Overall churn trends and KPIs
+An interactive Power BI dashboard was created to monitor customer churn, revenue at risk, and high-risk segments.
 
-This dashboard helps non-technical stakeholders understand churn patterns easily.
+**Key Metrics**
+ * Total Customers: 7,043
+ * Churn Rate: 26.54%
+ * Average Tenure: 32 months
+ * ARPU: $64.76
+ * Monthly Revenue at Risk: $139.13K
+ * Total Revenue at Risk: $456.12K
+ * High-Risk Customers: 3,875
+
+## Dashboard Insights
+
+* Month-to-month contracts show the highest churn
+* Fiber optic users churn more than DSL users
+* Electronic check payment method has the highest churn
+* Customers with short tenure (0–12 months) are at highest risk
+* Value-added services like online security and device protection reduce churn
 
 ## Final Conclusion
 
-The analysis shows that customers are more likely to churn if they:
- * Are on month-to-month contracts
- * Use electronic check payment methods
- * Have short tenure
- * Belong to high-risk demographic groups
+The analysis shows that customers are most likely to churn if they:
+* Are on month-to-month contracts
+* Use electronic check payment methods
+* Have short tenure
+* Do not use value-added services
+* Belong to higher-risk demographic groups
+
+Early engagement and service optimization are key to reducing churn and protecting revenue.
 
 ## Business Recommendations
 
-* Promote long-term contracts with discounts
+* Promote long-term contracts with discounts and offers
 * Encourage customers to switch from electronic checks to stable payment methods
-* Improve early customer engagement (first year is critical)
-* Design targeted retention strategies for high-risk groups
-* Use churn prediction to take proactive retention actions
+* Improve first-year customer engagement programs
+* Offer online security and device protection bundles
+* Design targeted retention campaigns for high-risk customer
 
 ## Tools & Technologies Used
 
